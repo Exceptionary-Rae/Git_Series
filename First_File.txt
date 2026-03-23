@@ -1,3 +1,7 @@
 This is a new file and our first commit
 
 I love Git
+
+This is a change
+
+I love merging and branching
